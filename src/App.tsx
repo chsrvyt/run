@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import {
   AlertTriangle,
   BarChart3,
@@ -160,7 +160,7 @@ function Topbar({ title }: { title: string }) {
   )
 }
 
-function IconButton({ label, children }: { label: string; children: React.ReactNode }) {
+function IconButton({ label, children }: { label: string; children: ReactNode }) {
   return (
     <button className="icon-button" type="button" aria-label={label} title={label}>
       {children}
@@ -464,7 +464,7 @@ function AnalyticsDashboard() {
   )
 }
 
-function Panel({ title, icon: Icon, children, className = '' }: { title: string; icon: typeof Home; children: React.ReactNode; className?: string }) {
+function Panel({ title, icon: Icon, children, className = '' }: { title: string; icon: typeof Home; children: ReactNode; className?: string }) {
   return (
     <section className={`panel ${className}`}>
       <div className="panel-title"><Icon size={18} /><h3>{title}</h3></div>
